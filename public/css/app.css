@@ -1,0 +1,24 @@
+main{ 
+    margin-top: 5.5rem; 
+} 
+
+.card-img-top {
+  height: 200px;      /* fixed height */
+  object-fit: cover;  /* crop and fit nicely */
+}
+
+
+.name-text {
+    color: #2c3e50;   /* Dark blue/gray */
+    font-weight: bold;
+  }
+
+  .address-text {
+    color: #16a085;   /* Teal green */
+    font-style: italic;
+  }
+
+  .phone-text {
+    color: #c0392b;   /* Strong red */
+    font-weight: 500;
+  }
